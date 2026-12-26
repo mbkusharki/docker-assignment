@@ -2,3 +2,4 @@ __pycache__/
 *.py[cod]
 tmp/
 Assignment.pdf
+make_screenshots.ps1

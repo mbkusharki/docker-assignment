@@ -68,7 +68,7 @@ Public repository: [mbkusharki/love-calculator](https://hub.docker.com/r/mbkusha
 
 ## Screenshots
 
-Add the required screenshots to the `screenshots/` directory:
+The required screenshots are included in the `screenshots/` directory:
 
 - `docker-images.png`
 - `dockerhub-repository.png`
